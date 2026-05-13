@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tên Dịch Vụ Của Bạn - Chuyên Nghiệp & Tận Tâm</title>
+    <style>
+        /* CSS cơ bản để trang web lung linh */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; color: #333; }
+        header { background: #004a99; color: #fff; padding: 1rem 0; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        
+        .container { width: 80%; margin: auto; overflow: hidden; }
+        
+        /* Hero Section */
+        #hero { background: #f4f4f4; padding: 60px 0; text-align: center; border-bottom: 3px solid #004a99; }
+        #hero h1 { font-size: 2.5rem; color: #004a99; }
+        #hero p { font-size: 1.2rem; color: #666; }
+
+        /* Dịch vụ */
+        .services { display: flex; justify-content: space-between; padding: 40px 0; }
+        .box { flex: 1; text-align: center; padding: 20px; border: 1px solid #ddd; margin: 10px; border-radius: 8px; transition: 0.3s; }
+        .box:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .box i { font-size: 40px; color: #004a99; }
+
+        /* Form Liên Hệ */
+        #contact { background: #004a99; color: #fff; padding: 40px 0; text-align: center; }
+        input, textarea { width: 80%; padding: 10px; margin: 10px 0; border-radius: 5px; border: none; }
+        button { background: #ffcc00; color: #333; padding: 10px 30px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #e6b800; }
+
+        footer { text-align: center; padding: 20px; background: #222; color: #fff; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>LOGO CỦA BẠN</h1>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h1>Chào mừng bạn đến với [Tên Thương Hiệu]</h1>
+            <p>Giải pháp tối ưu cho nhu cầu của bạn - Chuyên nghiệp, Uy tín, Chất lượng.</p>
+            <button onclick="window.location.href='#contact'">Liên Hệ Ngay</button>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 style="text-align: center; margin-top: 40px;">Dịch Vụ Của Chúng Tôi</h2>
+        <div class="services">
+            <div class="box">
+                <h3>Tư Vấn Tận Tâm</h3>
+                <p>Đội ngũ chuyên gia luôn sẵn sàng hỗ trợ bạn 24/7.</p>
+            </div>
+            <div class="box">
+                <h3>Chất Lượng Đảm Bảo</h3>
+                <p>Cam kết mang lại giá trị tốt nhất cho từng khách hàng.</p>
+            </div>
+            <div class="box">
+                <h3>Chi Phí Hợp Lý</h3>
+                <p>Giải pháp tối ưu với mức ngân sách tiết kiệm nhất.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Gửi Yêu Cầu Cho Chúng Tôi</h2>
+            <p>Để lại thông tin, chúng tôi sẽ liên hệ lại sau 5 phút!</p>
+            <form>
+                <input type="text" placeholder="Họ và tên" required><br>
+                <input type="email" placeholder="Email của bạn" required><br>
+                <textarea placeholder="Nội dung cần tư vấn"></textarea><br>
+                <button type="submit">GỬI YÊU CẦU</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 [Tên Thương Hiệu]. Thiết kế bởi Gemini.</p>
+    </footer>
+
+</body>
+</html>
